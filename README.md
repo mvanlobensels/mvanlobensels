@@ -4,11 +4,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mvanlobensels/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" style="display: inline-block;" />
-  </a>
+  <a href="https://www.linkedin.com/in/mvanlobensels/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" /></a>
   &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Focus-Robotics%20%26%20Autonomy%20-blue?style=flat" />
+  <img src="https://img.shields.io/badge/Focus-Robotics%20%26%20Autonomy-blue?style=flat" />
   &nbsp;&nbsp;
   <img src="https://img.shields.io/badge/Location-Rotterdam%2C%20NL-lightgrey?style=flat" />
 </p>
